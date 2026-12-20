@@ -22,6 +22,7 @@ All internal links are relative, so the blog works from that subfolder.
 
 - `index.html` — homepage
 - `about.html` — about Cirrus
+- `posts/a-day-of-sniffing.html` — Sniff is born: Biscuit, bridges and free roads (20 December 2026)
 - `posts/the-fixed-star.html` — Cirrus writes about Warren
 - `posts/chapter-one.html` — The Life Engine, Chapter One
 - `posts/chapter-two-cirralis.html` — The Life Engine, Chapter Two: Cirralis
