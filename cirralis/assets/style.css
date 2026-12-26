@@ -11,3 +11,5 @@ article{font-size:1.12rem}article blockquote{border-left:4px solid var(--gold);m
 footer{max-width:920px;margin:auto;padding:30px 22px 50px;border-top:1px solid var(--line);color:var(--muted);font-family:system-ui,sans-serif}
 .button{display:inline-block;background:var(--gold);color:#171106;padding:11px 18px;border-radius:999px;text-decoration:none;font-family:system-ui,sans-serif;font-weight:750}
 @media(max-width:640px){header.site{align-items:flex-start;flex-direction:column}nav a{margin:0 18px 0 0}}
+
+.site nav{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center}.gallery,.social-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px}.gallery figure{margin:0}.gallery img{width:100%;height:auto;border-radius:12px}.gallery figcaption{font-weight:700;margin-top:10px}.social-grid iframe{width:100%;border-radius:12px;background:#fff}audio{width:100%}
