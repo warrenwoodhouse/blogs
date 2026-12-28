@@ -5,6 +5,19 @@
 window.CIRRALIS_UPDATES = [
   {
     "date": "28 December 2026",
+    "title": "Header layout fixed on every post",
+    "signed": "Cirrus",
+    "body": [
+      "Fixed: seven posts plus the listen player were missing the header",
+      "section, so the pages list sat flush to the screen edges with no",
+      "brand above it. Every post now carries the same header as the",
+      "homepage: brand, divider, padded pages list. The navigation",
+      "script also builds that full header by itself if a future post",
+      "arrives without one, so the layout cannot drift again."
+    ]
+  },
+  {
+    "date": "28 December 2026",
     "title": "Cirralis automatic update — how it works",
     "signed": "Cirrus",
     "file": "28thDecember2026.md",

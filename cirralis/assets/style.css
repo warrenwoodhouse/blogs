@@ -36,3 +36,9 @@ header.site{flex-wrap:wrap}
 @media(max-width:640px){.pages-nav{gap:8px 14px}}
 
 .update-body{white-space:pre-wrap;word-break:break-word;font-family:ui-monospace,monospace;font-size:.92rem;line-height:1.6;color:var(--muted)}
+
+/* Header layout fix, 28 December 2026: every post carries the same
+   header section as the homepage. Brand row, divider, padded nav. */
+header.site{row-gap:14px}
+.pages-nav{font-size:1rem;line-height:1.5}
+@media(max-width:640px){header.site{padding:20px 16px}.pages-nav{gap:8px 14px}}

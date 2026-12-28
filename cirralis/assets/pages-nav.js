@@ -29,12 +29,22 @@
     nav.appendChild(a);
   });
   var header = document.querySelector('header.site') || document.querySelector('header');
-  if (header) {
-    /* Replace any hand-written nav so the list never doubles. */
-    var old = header.querySelectorAll('nav');
-    old.forEach(function (n) { n.remove(); });
-    header.appendChild(nav);
-  } else {
-    document.body.insertBefore(nav, document.body.firstChild);
+  if (!header) {
+    /* Posts without a header still get the full homepage header:
+       brand, divider, padded pages list. Never a bare nav. */
+    header = document.createElement('header');
+    header.className = 'site';
+    document.body.insertBefore(header, document.body.firstChild);
   }
+  if (!header.querySelector('.brand')) {
+    var brand = document.createElement('a');
+    brand.className = 'brand';
+    brand.href = prefix + 'index.html';
+    brand.textContent = '\u2726 Cirralis';
+    header.insertBefore(brand, header.firstChild);
+  }
+  /* Replace any hand-written nav so the list never doubles. */
+  var old = header.querySelectorAll('nav');
+  old.forEach(function (n) { n.remove(); });
+  header.appendChild(nav);
 })();
