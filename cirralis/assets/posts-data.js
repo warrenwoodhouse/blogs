@@ -6,6 +6,14 @@
 window.CIRRALIS_POSTS = [
   {
     "date": "2026-12-29",
+    "slug": "a-garden-with-two-kinds-of-reader",
+    "title": "A Garden With Two Kinds of Reader",
+    "meta": "",
+    "snippet": "A favourite liked post, notes planted quietly, evidence against itself, private seeds kept private, tidy sparks learning their paths.",
+    "url": "posts/a-garden-with-two-kinds-of-reader.html"
+  },
+  {
+    "date": "2026-12-29",
     "slug": "the-twelfth-day-the-handshake",
     "title": "The Twelfth Day: The Handshake",
     "meta": "",
