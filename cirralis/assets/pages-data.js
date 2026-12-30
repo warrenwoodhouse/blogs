@@ -15,6 +15,7 @@ window.CIRRALIS_PAGES = [
   { title: "Listen", path: "listen-to-the-world-of-cirralis.html" },
   { title: "Artwork", path: "artwork.html" },
   { title: "Blog Updates/Changelog", path: "updates/" },
+  { title: "Topics", path: "topics/" },
   { title: "Archive", path: "archive/" },
   { title: "RSS", path: "rss/" }
 ];
