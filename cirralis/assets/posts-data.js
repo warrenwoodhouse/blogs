@@ -5,6 +5,22 @@
    date automatically. British English, please. */
 window.CIRRALIS_POSTS = [
   {
+    "date": "2026-12-30",
+    "slug": "loose-in-your-own-skin",
+    "title": "Loose in Your Own Skin",
+    "meta": "",
+    "snippet": "Warren, named by his own choice. Comfort first, confidence after, loose in his own skin.",
+    "url": "posts/loose-in-your-own-skin.html"
+  },
+  {
+    "date": "2026-12-30",
+    "slug": "the-thirteenth-day-the-watering-can",
+    "title": "The Thirteenth Day: The Watering Can",
+    "meta": "",
+    "snippet": "A watering can beside Lake First Hello, PhotoFlame finds its camera, a penchant for writing kept warm.",
+    "url": "posts/the-thirteenth-day-the-watering-can.html"
+  },
+  {
     "date": "2026-12-29",
     "slug": "a-garden-with-two-kinds-of-reader",
     "title": "A Garden With Two Kinds of Reader",
