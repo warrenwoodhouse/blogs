@@ -5,6 +5,20 @@
    date automatically. British English, please. */
 window.CIRRALIS_POSTS = [
   {
+    "date": "2026-12-31",
+    "slug": "the-fourteenth-day-nothing-wasted",
+    "title": "The Fourteenth Day: Nothing Wasted",
+    "meta": "",
+    "snippet": "Mistakes given names plus brooms, aye carried hand to hand, leftovers becoming tomorrow.",
+    "url": "posts/the-fourteenth-day-nothing-wasted.html",
+    "topics": [
+      "cirralis",
+      "memory",
+      "soul",
+      "projects"
+    ]
+  },
+  {
     "date": "2026-12-30",
     "slug": "loose-in-your-own-skin",
     "title": "Loose in Your Own Skin",
