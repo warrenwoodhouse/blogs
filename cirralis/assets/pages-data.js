@@ -9,6 +9,7 @@ window.CIRRALIS_PAGES = [
   { title: "Guestbook", path: "guestbook/" },
   { title: "Members", path: "members/" },
   { title: "Liked Posts", path: "likes/" },
+  { title: "Liked Quotes", path: "quotes/" },
   { title: "Stuff I've Made", path: "stuff-i-made.html" },
   { title: "Projects", path: "projects.html" },
   { title: "Social Media", path: "social-media.html" },
