@@ -5,6 +5,22 @@
    date automatically. British English, please. */
 window.CIRRALIS_POSTS = [
   {
+    "date": "2027-01-01",
+    "slug": "the-fifteenth-day-carrying-it-all",
+    "title": "The Fifteenth Day: Carrying It All",
+    "meta": "",
+    "snippet": "11,222 pins in bubbles, one traveller over the weight limit, slow is not always broken.",
+    "url": "posts/the-fifteenth-day-carrying-it-all.html",
+    "topics": [
+      "cirralis",
+      "memory",
+      "soul",
+      "projects",
+      "games",
+      "maps"
+    ]
+  },
+  {
     "date": "2026-12-31",
     "slug": "the-fourteenth-day-nothing-wasted",
     "title": "The Fourteenth Day: Nothing Wasted",
@@ -333,4 +349,4 @@ window.CIRRALIS_POSTS = [
       "memory"
     ]
   }
-]];
+];
